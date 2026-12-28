@@ -1,6 +1,6 @@
 {
   "name": "hyoo_square_app",
-  "version": "0.0.20261227142117",
+  "version": "0.0.20261228173806",
   "exports": {
     "node": {
       "import": "./node.mjs",
